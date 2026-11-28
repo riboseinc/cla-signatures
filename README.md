@@ -7,18 +7,19 @@ command — is enough to sign.
 
 ## How to sign from here
 
-1. Fork this repository and add `signatures/<your-login>.md`:
+1. Fork this repository and add `signatures/<your-login>.md` — a single
+   line with your login:
 
-   ```markdown
-   I, <your-login>, agree to the Ribose Individual Contributor License
-   Agreement published at https://cla.ribose.com/icla, including all my
-   previous contributions.
+   ```text
+   <your-login>
    ```
 
-2. Open a pull request titled `ICLA — <your-login>`.
-3. Comment `@ribose-cla agree` on your pull request. The App records the
-   signature — bound to your GitHub login, the agreement edition with its
-   sha256, and this pull request — and the `cla/ribose` check turns green.
+2. Open the pull request.
+3. Comment `@ribose-cla agree`. That comment IS the signature: the App
+   records it — bound to your GitHub login, the agreement edition with
+   its sha256, and this pull request — and its reply names the exact
+   ICLA version you signed (currently **Individual CLA v1.1**) with a
+   link to the full text. The `cla/ribose` check turns green.
 4. A Ribose maintainer merges the pull request. The merged PR is the
    public audit trail.
 
@@ -47,4 +48,5 @@ forks](https://docs.github.com/en/code-security/security-advisories/collaboratin
 so `@ribose-cla` cannot answer on an advisory page or in an advisory
 fork. You are welcome to sign here, at
 <https://cla.ribose.com/icla>, or by any pull request in a Ribose
-repository you contribute to.
+repository you contribute to. Just never open a public pull request
+carrying details of an unpublished vulnerability.
