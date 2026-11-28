@@ -7,21 +7,17 @@ command — is enough to sign.
 
 ## How to sign from here
 
-1. Fork this repository and add `signatures/<your-login>.md` — a single
-   line with your login:
+**Comment `@ribose-cla agree` on the pinned sign-here issue.** That
+comment IS the signature: the App records it — bound to your GitHub
+login, the agreement edition with its sha256, and this thread — and its
+reply names the exact ICLA version you signed (currently **Individual
+CLA v1.1**) with a link to the full text. No fork, no file, no pull
+request.
 
-   ```text
-   <your-login>
-   ```
-
-2. Open the pull request.
-3. Comment `@ribose-cla agree`. That comment IS the signature: the App
-   records it — bound to your GitHub login, the agreement edition with
-   its sha256, and this pull request — and its reply names the exact
-   ICLA version you signed (currently **Individual CLA v1.1**) with a
-   link to the full text. The `cla/ribose` check turns green.
-4. A Ribose maintainer merges the pull request. The merged PR is the
-   public audit trail.
+Prefer a pull request? Add `signatures/<your-login>.md` (a single line
+with your login) and comment the same command on it — the merged PR is
+the public audit trail. Any pull request you author in any Ribose
+repository works the same way.
 
 `@ribose-cla help` lists every command; `@ribose-cla status` shows your
 coverage at any time.
